@@ -24,9 +24,9 @@ Webpack WordPress
 |   |   |   style.scss
 |   |   |   footer.scss
 │   |
-│   └─── dist
-│       └───  js 
-│       └───  modules
-│       └───  images
+│   └─── [dist](https://github.com/wonder32/Webpack-Wordpress/wiki/Dist-folder)
+│   |   └───  js 
+│   |   └───  modules
+│   |   └───  images
 
 ```
